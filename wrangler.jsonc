@@ -1,0 +1,8 @@
+{
+  // Publishes only the prototype folder
+  "name": "stayrules-prototype",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./prototype" },
+  "routes": [{ "pattern": "stayrules.explodingtravel.com", "custom_domain": true }],
+  "workers_dev": false
+}
